@@ -28,20 +28,27 @@ const Contact = () => {
     const object = Object.fromEntries(formData);
     const json = JSON.stringify(object);
 
-    const res = await fetch(contactApiUrl, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json"
-      },
-      body: json
-    }).then((res) => res.json());
+    try {
+      const response = await fetch(contactApiUrl, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: json
+      });
+      const res = await response.json();
 
-    if (res.success) {
+      if (!response.ok || !res.success) {
+        throw new Error(res.message || "The form service rejected the submission.");
+      }
+
       event.target.reset();
       setCaptchaToken("");
       captchaRef.current?.resetCaptcha();
-      alert('Message has sent successfully');
+      alert("Message sent successfully.");
+    } catch (error) {
+      alert(`Message could not be sent: ${error.message}`);
     }
   };
 
