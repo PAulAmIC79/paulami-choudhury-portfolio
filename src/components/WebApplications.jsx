@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { FaChartLine, FaBrain, FaBuilding, FaTools, FaExternalLinkAlt } from 'react-icons/fa';
 
@@ -167,7 +166,7 @@ const WebApplications = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
                     {app.who && (
                       <div>
-                        <p className="text-[11px] uppercase text-gray-500 font-semibold tracking-wide mb-1">Who it's for</p>
+                        <p className="text-[11px] uppercase text-gray-500 font-semibold tracking-wide mb-1">Who it&apos;s for</p>
                         <p className="text-gray-400 text-xs sm:text-sm leading-relaxed">{app.who}</p>
                       </div>
                     )}

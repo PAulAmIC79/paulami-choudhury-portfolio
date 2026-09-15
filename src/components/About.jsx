@@ -1,5 +1,3 @@
-import React from "react";
-import { HiArrowNarrowDown } from "react-icons/hi";
 import Certificate from "../certificate";
 import UdemyCertificate from "../udemyCertificate";
 import { motion } from "framer-motion";
@@ -47,9 +45,9 @@ export default function About() {
             transition={{ duration: 0.7, delay: 0.4 }}
             className="sm:mb-8 leading-relaxed text-base sm:text-lg text-gray-300 max-w-2xl"
           >
-            I'm a Full Stack Web Developer trained on front-end development & back-end support, based in West Bengal.
+            I&apos;m a Full Stack Web Developer trained on front-end development & back-end support, based in West Bengal.
             I am passionate about web development & eager to leverage my skills in a professional environment.
-            With a focus on delivering high-quality projects on time, I'm seeking opportunities to contribute,
+            With a focus on delivering high-quality projects on time, I&apos;m seeking opportunities to contribute,
             collaborate & learn.
           </motion.p>
           <motion.div 

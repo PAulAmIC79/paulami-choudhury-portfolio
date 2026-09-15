@@ -1,4 +1,4 @@
-import React from 'react';
+import PropTypes from 'prop-types';
 
 const BackgroundWrapper = ({ children }) => {
   return (
@@ -10,6 +10,10 @@ const BackgroundWrapper = ({ children }) => {
       </div>
     </div>
   );
+};
+
+BackgroundWrapper.propTypes = {
+  children: PropTypes.node.isRequired,
 };
 
 export default BackgroundWrapper; 

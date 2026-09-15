@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { FaHtml5, FaCss3Alt, FaJs, FaNodeJs, FaReact, FaWordpress } from 'react-icons/fa';
 import { SiExpress, SiMongodb, SiNextdotjs, SiPostgresql, SiShopify } from 'react-icons/si';

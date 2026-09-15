@@ -1,5 +1,4 @@
-import React from 'react';
-import { FaRegCopyright, FaHeart } from "react-icons/fa";
+import { FaRegCopyright } from "react-icons/fa";
 import { FaCircle } from "react-icons/fa";
 
 const Last = () => {

@@ -1,7 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { SiShopify } from 'react-icons/si';
-import { Link } from 'react-scroll';
 
 const ShopifyCallToAction = () => {
   return (
@@ -35,12 +33,12 @@ const ShopifyCallToAction = () => {
 
             {/* Subheading */}
             <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl leading-relaxed">
-              Let's build an experience your customers want to come back to.
+              Let&apos;s build an experience your customers want to come back to.
             </p>
 
             {/* Description */}
             <p className="text-base sm:text-lg text-gray-400 mb-8 max-w-2xl leading-relaxed">
-              Whether you're starting a new Shopify store, customizing an existing theme, or optimizing your customer journey, I'm ready to help you create an e-commerce experience that converts.
+              Whether you&apos;re starting a new Shopify store, customizing an existing theme, or optimizing your customer journey, I&apos;m ready to help you create an e-commerce experience that converts.
             </p>
 
             {/* CTA Buttons */}

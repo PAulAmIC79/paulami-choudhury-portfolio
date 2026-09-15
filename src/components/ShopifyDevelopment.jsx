@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { SiShopify } from 'react-icons/si';
 import { FaStore, FaCode, FaDesktop, FaShoppingCart, FaMobileAlt, FaSearch, FaCogs, FaImage } from 'react-icons/fa';
@@ -155,7 +154,7 @@ const ShopifyDevelopment = () => {
             className="text-center mb-8 sm:mb-12"
           >
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
-              I Don't Just Build Pages.
+              I Don&apos;t Just Build Pages.
             </h2>
             <h3 className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-green-400 via-emerald-400 to-teal-400 bg-clip-text text-transparent mb-6">
               I Build Customer Journeys.
@@ -197,7 +196,7 @@ const ShopifyDevelopment = () => {
             className="bg-gradient-to-r from-green-900/20 to-emerald-900/20 border border-green-500/20 rounded-xl p-6 sm:p-8 text-center"
           >
             <p className="text-gray-200 text-base sm:text-lg leading-relaxed">
-              <span className="font-semibold text-green-400">Every design and development decision</span> is made with the customer journey in mind. A Shopify store isn't just a collection of pages — it's an experience that guides customers from curiosity to confidence to conversion.
+              <span className="font-semibold text-green-400">Every design and development decision</span> is made with the customer journey in mind. A Shopify store isn&apos;t just a collection of pages — it&apos;s an experience that guides customers from curiosity to confidence to conversion.
             </p>
           </motion.div>
         </div>

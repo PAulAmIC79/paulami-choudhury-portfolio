@@ -1,6 +1,3 @@
-import React from 'react';
-import { FaPhone } from 'react-icons/fa';
-import { HiArrowDown } from 'react-icons/hi';
 
 const Hero = () => {
   return (

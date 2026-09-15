@@ -1,5 +1,4 @@
-import React from "react";
-import { FaPaperPlane, FaRedo, FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub, FaTwitter, FaInstagram, FaFacebook } from "react-icons/fa";
+import { FaPaperPlane, FaRedo, FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub } from "react-icons/fa";
 import { motion } from "framer-motion";
 const Contact = () => {
   const refreshPage = () => {

@@ -1,5 +1,3 @@
-import React from 'react'
-
 const Certificate = () => {
   return (
     <a href="MERN_Certificate.pdf" target="_blank" rel="noreferrer" >
