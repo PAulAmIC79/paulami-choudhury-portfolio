@@ -1,19 +1,34 @@
 import { FaPaperPlane, FaRedo, FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub } from "react-icons/fa";
 import { motion } from "framer-motion";
+import HCaptcha from "@hcaptcha/react-hcaptcha";
+import { useRef, useState } from "react";
+
+const contactApiUrl = import.meta.env.VITE_CONTACT_API_URL;
+const contactApiKey = import.meta.env.VITE_CONTACT_API_KEY;
+
 const Contact = () => {
+  const [captchaToken, setCaptchaToken] = useState("");
+  const captchaRef = useRef(null);
+
   const refreshPage = () => {
     window.location.reload(false);
   };
 
   const onSubmit = async (event) => {
     event.preventDefault();
+    if (!captchaToken) {
+      alert("Please complete the captcha before sending your message.");
+      return;
+    }
+
     const formData = new FormData(event.target);
-    formData.append("access_key", "8ea21553-121b-4370-93a7-031914aea616");
+    formData.append("access_key", contactApiKey);
+    formData.append("h-captcha-response", captchaToken);
 
     const object = Object.fromEntries(formData);
     const json = JSON.stringify(object);
 
-    const res = await fetch("https://api.web3forms.com/submit", {
+    const res = await fetch(contactApiUrl, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -24,6 +39,8 @@ const Contact = () => {
 
     if (res.success) {
       event.target.reset();
+      setCaptchaToken("");
+      captchaRef.current?.resetCaptcha();
       alert('Message has sent successfully');
     }
   };
@@ -211,6 +228,17 @@ const Contact = () => {
                   placeholder="Enter your message"
                   className="w-full px-3 sm:px-4 py-2 sm:py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 text-white placeholder-gray-400 transition-colors duration-300 resize-none text-sm sm:text-base"
                 ></textarea>
+              </motion.div>
+
+              <motion.div variants={itemVariants} className="flex justify-center">
+                <HCaptcha
+                  ref={captchaRef}
+                  sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"
+                  reCaptchaCompat={false}
+                  onVerify={setCaptchaToken}
+                  onExpire={() => setCaptchaToken("")}
+                  onError={() => setCaptchaToken("")}
+                />
               </motion.div>
 
               <motion.div 
